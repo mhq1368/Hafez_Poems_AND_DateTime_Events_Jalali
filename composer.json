@@ -1,0 +1,7 @@
+{
+  "require": {
+    "firebase/php-jwt": "^7.0",
+    "morilog/jalali": "^3.5",
+    "zircote/swagger-php": "^6.1"
+  }
+}
