@@ -8,7 +8,9 @@ require_once __DIR__ . '/controllers/dateController.php';
 require_once __DIR__ . '/helpers/rateLimiter.php';
 
 
-
+$scheme = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? 'https' : 'http';
+$host = $_SERVER['HTTP_HOST'];
+$baseUrl = $scheme . '://' . $host . '/api';
 
 $method = $_SERVER['REQUEST_METHOD'];
 
@@ -182,6 +184,9 @@ if ($method === 'GET' && $uri === 'docs/faal') {
 }
 
 
+
+
+
 /*
 |--------------------------------------------------------------------------
 | GET /api/docs/assets/style.css
@@ -226,9 +231,21 @@ if (
 | اگر هیچ روتی پیدا نشد
 |--------------------------------------------------------------------------
 */
-jsonResponse([
-    'status' => false,
-    'message' => 'Route not found',
-    'debug_uri' => $uri,
-    'request_uri' => $_SERVER['REQUEST_URI']
-], 404);
+
+
+    http_response_code(404);
+    require_once __DIR__ . '/docs/404.php';
+    exit;
+
+
+
+
+
+
+
+// jsonResponse([
+//     'status' => false,
+//     'message' => 'Route not found',
+//     'debug_uri' => $uri,
+//     'request_uri' => $_SERVER['REQUEST_URI']
+// ], 404);

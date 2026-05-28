@@ -158,6 +158,7 @@ aside {
     overflow-x: hidden;
     z-index: 1000;
 }
+
 p {
     text-align: justify !important;
 }
@@ -232,7 +233,7 @@ p {
 
 /* Main */
 main {
-   
+
     margin-right: 290px;
     padding: 38px;
     max-width: calc(1180px + 290px);
@@ -404,7 +405,7 @@ main {
     color: var(--muted);
     line-height: 2;
     margin-top: 0;
-     text-align: justify !important;
+    text-align: justify !important;
 }
 
 /* Tabs */
@@ -616,7 +617,7 @@ aside::-webkit-scrollbar-track {
    از اینجا منوی پایین فعال می‌شود
 ========================= */
 @media (max-width: 900px) {
-     body {
+    body {
         padding-bottom: 88px;
     }
 
@@ -691,7 +692,7 @@ aside::-webkit-scrollbar-track {
     .hero p {
         font-size: 14px;
         line-height: 2;
-         text-align: justify !important;
+        text-align: justify !important;
     }
 
     .info-grid {
@@ -748,6 +749,114 @@ aside::-webkit-scrollbar-track {
     }
 }
 
+
+/*========================
+    404 Page
+========================= */
+.notfound-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.notfound-card {
+    width: 100%;
+    max-width: 760px;
+    background: #111827;
+    border: 1px solid #1f2937;
+    border-radius: 24px;
+    padding: 48px 32px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .35);
+    text-align: center;
+}
+
+.notfound-code {
+    font-size: 96px;
+    font-weight: 900;
+    line-height: 1;
+    margin-bottom: 16px;
+    color: #60a5fa;
+    letter-spacing: 2px;
+}
+
+.notfound-title {
+    font-size: 30px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+.notfound-text {
+    color: #cbd5e1;
+    font-size: 16px;
+    line-height: 2;
+    text-align: justify;
+    text-align-last: right;
+    direction: rtl;
+    margin-bottom: 28px;
+}
+
+.notfound-path {
+    direction: ltr;
+    background: #0b1220;
+    border: 1px solid #243041;
+    color: #93c5fd;
+    padding: 14px 18px;
+    border-radius: 14px;
+    font-size: 14px;
+    margin-bottom: 30px;
+    overflow-x: auto;
+}
+
+.notfound-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.notfound-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: .2s ease;
+}
+
+.notfound-btn.primary {
+    background: #2563eb;
+    color: #fff;
+}
+
+.notfound-btn.primary:hover {
+    background: #1d4ed8;
+}
+
+.notfound-btn.secondary {
+    background: transparent;
+    color: #cbd5e1;
+    border: 1px solid #334155;
+}
+
+.notfound-btn.secondary:hover {
+    background: #1e293b;
+}
+
+.notfound-badge {
+    display: inline-block;
+    margin-bottom: 18px;
+    background: rgba(239, 68, 68, 0.12);
+    color: #fca5a5;
+    border: 1px solid rgba(239, 68, 68, 0.25);
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
 /* =========================
    Mobile
 ========================= */
@@ -798,7 +907,7 @@ aside::-webkit-scrollbar-track {
     .hero p {
         font-size: 13px;
         line-height: 2;
-         text-align: justify !important;
+        text-align: justify !important;
     }
 
     .section {
@@ -848,7 +957,7 @@ aside::-webkit-scrollbar-track {
     .endpoint-body p {
         font-size: 13px;
         line-height: 2;
-         text-align: justify !important;
+        text-align: justify !important;
     }
 
     .endpoint-title {
@@ -961,7 +1070,7 @@ aside::-webkit-scrollbar-track {
 
     .hero p {
         font-size: 12.5px;
-         text-align: justify !important;
+        text-align: justify !important;
     }
 
     .endpoint-card {
